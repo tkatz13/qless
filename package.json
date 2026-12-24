@@ -4,7 +4,14 @@
   "scripts": {
     "dev": "npm run build && node tools/preview.mjs",
     "test": "node tools/build.mjs && node --test tools/*.test.mjs",
-    "build": "node tools/build.mjs"
+    "build": "node tools/build.mjs",
+    "start": "node tools/serve.mjs"
   },
-  "name": "qless"
+  "name": "qless",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "word-list": "4.1.0"
+  }
 }
