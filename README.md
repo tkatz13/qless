@@ -23,6 +23,12 @@ QLESS_WORDLIST=/path/to/wordlist.txt npm run dev
 
 The live site's bundled dictionary and deployment credentials/configuration are not included here. The public repository is a source snapshot, not the live deployment pipeline.
 
+## Deploy on Render
+
+`render.yaml` defines a free web service that deploys every commit to `main`. In Render, choose **New > Blueprint** and pick this repository. The build uses the openly licensed `word-list` package as its dictionary.
+
+Rooms are held in memory, so a restart, deploy, or idle spin-down closes them. Solo boards stay in each player’s browser.
+
 ## Layout
 
 - `dist/index.html`: responsive board, word-check UI, and multiplayer client.
